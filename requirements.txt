@@ -1,0 +1,5 @@
+streamlit==1.53.0
+yfinance==1.0
+pandas==2.3.3
+plotly==6.5.2
+tzdata==2025.3
